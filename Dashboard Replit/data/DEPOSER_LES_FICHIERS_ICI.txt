@@ -1,0 +1,8 @@
+Déposez ici les 3 derniers exports Excel (.xlsx) :
+
+  • Fichier d'appro          -> le nom doit contenir "appro"
+  • Nouveau fichier CA Hartô -> le nom doit contenir "CA"
+  • Master fichier ADV       -> le nom doit contenir "ADV"
+
+Puis rechargez la page du dashboard. C'est tout.
+Les anciens fichiers peuvent être remplacés/écrasés à chaque mise à jour.
